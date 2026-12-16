@@ -1,6 +1,6 @@
 # 程设范式期末上机考回忆版
 ## P1
- - 给定一个长度为$n$的字符串$s$，找到两个不相交的回文子序列，使得它们的长度之乘积最大。
+ - 给定一个长度为 $n$ 的字符串 $s$ ，找到两个不相交的回文子序列，使得它们的长度之乘积最大。
  - $2 \leq n \leq 10$
 <details>
 <summary>提示1：</summary>
@@ -8,7 +8,7 @@
 </details>
 <details>
 <summary>提示2：</summary>
-考虑位运算，从1到(1<< n)-1 枚举所有可能的子集（01向量）。
+考虑位运算，从 $1$ 到 $(1<< n)-1$ 枚举所有可能的子集（01向量）。
 </details>
 <details>
 <summary>AC Code：</summary>
@@ -93,9 +93,9 @@ value 的30%。
 
 <details>
 <summary>后记</summary>
-后来考完试回宿舍询问gemini的时候发现了原来P1也是一道原题，
+后来考完试回宿舍询问gemini的时候发现了原来P1也是一道力扣原题，
  <a href="https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/description/" target="_打开方式">原题</a>
- ，力扣难度分1869，放在P1搞人心态，无敌了。
+ ，力扣难度分1869，放在P1搞人心态，无敌了。我也听有人说题简单，刷透力扣hot100就能满分机考，不予置评^ ^
 </details>
 
 
